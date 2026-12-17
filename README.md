@@ -1,0 +1,2 @@
+# .github
+CIDChat organization profile
